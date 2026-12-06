@@ -1,237 +1,445 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Submit Paper | AIPL Journal</title>
-<link rel="stylesheet" href="style.css">
-<header>
-  <div class="head">
-    <div class="logo">
-      <img src="logo.png" alt="AIPL Logo" class="site-logo">
-      <div>
-        <h1>AIPL Journal of Engineering Research & Technology</h1><span>(AIPL-JERT)</span></div>
-      </div>
-       </div>
-    <div class="index-badge">Peer Reviewed | Open Access<br>Multidisciplinary Research Journal</div>
-  </div>
-    </div>
 
+<title>Journal Archive | AIPL-JERT</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+.issue-card {
+    background: #ffffff;
+    border: 1px solid #dddddd;
+    border-radius: 14px;
+    padding: 22px;
+    margin: 20px 0;
+}
+
+.issue-heading {
+    font-size: 20px;
+    font-weight: 600;
+    color: #222222;
+    padding-bottom: 18px;
+    border-bottom: 1px solid #dddddd;
+    margin-bottom: 10px;
+}
+
+.paper-item {
+    padding: 22px 0;
+    border-bottom: 1px solid #dddddd;
+}
+
+.paper-item:last-child {
+    border-bottom: none;
+    padding-bottom: 5px;
+}
+
+.paper-title {
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.6;
+    color: #151515;
+    margin: 0 0 10px;
+}
+
+.paper-authors {
+    font-size: 16px;
+    color: #666666;
+    margin: 0 0 15px;
+}
+
+.paper-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.view-btn,
+.download-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 12px 16px;
+    border-radius: 6px;
+    color: #ffffff !important;
+    font-size: 15px;
+    font-weight: 500;
+    text-decoration: none !important;
+    transition: background 0.2s ease;
+}
+
+.view-btn {
+    background: #164779;
+}
+
+.download-btn {
+    background: #217346;
+}
+
+.view-btn:hover {
+    background: #10345a;
+}
+
+.download-btn:hover {
+    background: #175936;
+}
+
+.paper-buttons svg {
+    width: 17px;
+    height: 17px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.coming-soon {
+    padding: 16px;
+    background: #f4f6f8;
+    border-left: 4px solid #164779;
+    border-radius: 4px;
+    margin-top: 20px;
+}
+
+@media (max-width: 600px) {
+    .issue-card {
+        padding: 15px;
+    }
+
+    .paper-title {
+        font-size: 16px;
+    }
+
+    .view-btn,
+    .download-btn {
+        font-size: 14px;
+        padding: 10px 12px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+    <div class="head">
+        <div class="logo">
+            <img src="logo.png"
+                 alt="AIPL Logo"
+                 class="site-logo">
+
+            <div>
+                <h1>AIPL Journal of Engineering Research &amp; Technology</h1>
+                <span>(AIPL-JERT)</span>
+            </div>
+        </div>
+
+        <div class="index-badge">
+            Peer Reviewed | Open Access<br>
+            Multidisciplinary Research Journal
+        </div>
+    </div>
 
     <!-- NAVIGATION -->
+
     <nav>
-
-      <ul>
-
-        <li>
-          <a href="index.html">
-            Home
-          </a>
-        </li>
-
-        <li>
-          <a href="about.html">
-            About Journal
-          </a>
-        </li>
-
-        <li>
-          <a href="call-for-papers.html">
-            Call for Papers
-          </a>
-        </li>
-
-        <li>
-          <a href="author-guidelines.html">
-            Author Guidelines
-          </a>
-        </li>
-
-        <li>
-          <a class="active" href="archive.html">
-            Archive
-          </a>
-        </li>
-
-        <li>
-          <a href="editorial-board.html">
-            Editorial Board
-          </a>
-        </li>
-
-        <li>
-          <a href="contact.html">
-            Contact Us
-          </a>
-        </li>
-
-        <li>
-          <a href="submit-paper.html">
-            Submit Paper
-          </a>
-        </li>
-
-      </ul>
-
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Journal</a></li>
+            <li><a href="call-for-papers.html">Call for Papers</a></li>
+            <li><a href="author-guidelines.html">Author Guidelines</a></li>
+            <li><a class="active" href="archive.html">Archive</a></li>
+            <li><a href="editorial-board.html">Editorial Board</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="submit-paper.html">Submit Paper</a></li>
+        </ul>
     </nav>
+</header>
 
-  </header>
+<!-- PAGE TITLE -->
 
+<section class="page-title">
+    <h2>Journal Archive</h2>
+    <p>Published Issues and Current Issues</p>
+</section>
 
-  <!-- PAGE TITLE -->
-  <section class="page-title">
+<!-- MAIN CONTENT -->
 
-    <h2>
-      Journal Archive
-    </h2>
+<main class="container">
 
-    <p>
-      Published Issues and Current Issues
-    </p>
-
-  </section>
-
-
-  <!-- MAIN CONTENT -->
-  <section class="container">
-
-
-    <!-- CURRENT ISSUES -->
 <div class="content-box">
 
-  <h3>Current Issues - Volume 1 (2026)</h3>
+<h3>Current Issues - Volume 1 (2026)</h3>
 
-  <!-- JULY 2026 ISSUE -->
-  <h4>Volume 1 Issue 1 (July 2026)</h4>
+<div class="issue-card">
 
-  <ol class="paper-list">
+<h4 class="issue-heading">
+    Volume 1 Issue 1 (July 2026)
+</h4>
 
-    <!-- PAPER 1 -->
-    <li>
-      <a href="https://drive.google.com/file/d/1KW-zM7_IcAl2b7nibcELzO7xCAOvhZ4i/view?usp=sharing"
-         target="_blank"
-         rel="noopener noreferrer">
-        Deep Fake Generation and Detection: A Deep Learning Perspective Across Image, Video, and Audio Modalities
-      </a>
-      <p>Juhi Singh, Deepak Mishra</p>
-    </li>
+<!-- PAPER 1 -->
 
+<article class="paper-item">
 
-    <!-- PAPER 2 -->
-    <li>
-      <a href="https://drive.google.com/file/d/1t4P7xH8OZvn01iwrqF4qR78Pmk6WW6Ln/view?usp=sharing"
-         target="_blank"
-         rel="noopener noreferrer">
-       Design, Development, Performance Analysis, and Applications of an Energy-Efficient Evaporative Cooler
-      </a>
-      <p>Mahesh Kumar, Suresh Kumar Badholiya</p>
-    </li>
+<h5 class="paper-title">
+Deep Fake Generation and Detection: A Deep Learning Perspective Across Image, Video, and Audio Modalities
+</h5>
 
+<p class="paper-authors">
+Juhi Singh, Deepak Mishra
+</p>
 
-    <!-- PAPER 3 -->
-    <li>
-      <a href="https://drive.google.com/file/d/1-DeKbDW_6lCbY5pnpTTIxJ2duwanmvDF/view?usp=sharing"
-         target="_blank"
-         rel="noopener noreferrer">
-        Performance Analysis and Enhancement of a Triple-Tube Latent Heat Storage System Through Inline and Staggered Circular Fin Configurations
-      </a>
-      <p>Rahul Kumar, Suresh Kumar Badholiya </p>
-    </li>
-       <!-- PAPER 4 -->
-    <li>
-      <a href="https://drive.google.com/file/d/1Q7aioCO-rVj1FfOfv6wWeUbLTy2mlCLL/view?usp=sharing"
-         target="_blank"
-         rel="noopener noreferrer">
-        Detecting Linguistic Fraud in Supply Chains via Semantic Commitments
-      </a>
-      <p>Mitchelle Ashley Creado</p>
-    </li>
-       <!-- PAPER 5 -->
-    <li>
-      <a href="https://drive.google.com/file/d/1qzWgiUBxqepZSS9LydTFmbjy2Y8dVpXo/view?usp=sharing"
-         target="_blank"
-         rel="noopener noreferrer">
-       A Dynamic Smart Scoring Framework for NAND Flash Wear Management: Statistical Validation, Lifespan Assessment, and Cost–Benefit Analysis
-      </a>
-      <p>Anjali Pandey, Ritesh Sadiwala, Ashish Mishra</p>
-    </li>
+<div class="paper-buttons">
 
-  </ol>
+<a class="view-btn"
+   href="papers/volume-1/issue-1/AIPL-2026-001.pdf"
+   target="_blank"
+   rel="noopener noreferrer">
+   View PDF
+</a>
 
-          <strong>
-            Volume 1 Issue 2 (December 2026)
-          </strong>
+<a class="download-btn"
+   href="papers/volume-1/issue-1/AIPL-2026-001.pdf"
+   download>
+   Download PDF
+</a>
 
-          — Coming Soon
+</div>
+</article>
 
-        </li>
+<!-- PAPER 2 -->
 
-      </ul>
+<article class="paper-item">
 
-    </div>
+<h5 class="paper-title">
+Design, Development, Performance Analysis, and Applications of an Energy-Efficient Evaporative Cooler
+</h5>
 
+<p class="paper-authors">
+Mahesh Kumar, Suresh Kumar Badholiya
+</p>
 
+<div class="paper-buttons">
 
-    <!-- SPECIAL ISSUES -->
-    <div class="content-box">
+<a class="view-btn"
+   href="papers/volume-1/issue-1/AIPL-2026-002.pdf"
+   target="_blank"
+   rel="noopener noreferrer">
+   View PDF
+</a>
 
-      <h3>
-        Special Issues / Proceedings
-      </h3>
+<a class="download-btn"
+   href="papers/volume-1/issue-1/AIPL-2026-002.pdf"
+   download>
+   Download PDF
+</a>
 
-      <ul>
+</div>
+</article>
 
-       <li>
-  <strong>Conference Special Issue</strong>
+<!-- PAPER 3 -->
 
-  <p>
-    <strong>
-      International e-Conference on Interdisciplinary Research, Education and
-      Advanced Collaborative Technologies (INTREACT 2026)
-    </strong>
-  </p>
+<article class="paper-item">
 
-  <ol class="paper-list">
-    <li>
-      <a
-        href="https://drive.google.com/file/d/1feOXFz_19ZYaSRDlltuogWUw4e6h7sJ2/view?usp=sharing"
-        target="_blank"
-      >
-        Download Abstract Book
-    </li>
-  </ol>
-</li>
+<h5 class="paper-title">
+Performance Analysis and Enhancement of a Triple-Tube Latent Heat Storage System Through Inline and Staggered Circular Fin Configurations
+</h5>
 
+<p class="paper-authors">
+Rahul Kumar, Suresh Kumar Badholiya
+</p>
 
-      </ul>
+<div class="paper-buttons">
 
-    </div>
+<a class="view-btn"
+   href="papers/volume-1/issue-1/AIPL-2026-003.pdf"
+   target="_blank"
+   rel="noopener noreferrer">
+   View PDF
+</a>
 
+<a class="download-btn"
+   href="papers/volume-1/issue-1/AIPL-2026-003.pdf"
+   download>
+   Download PDF
+</a>
 
-  </section>
+</div>
+</article>
 
+<!-- PAPER 4 -->
 
-  <!-- FOOTER -->
-  <footer class="footer">
-  <div class="footer-grid">
-    <div><h3>Avaaya Infotech Private Limited</h3><p>Publishing, research support, academic collaboration and innovation services for institutions, researchers and students.</p></div>
-    <div><h3>Quick Links</h3><p><a href="about.html">About Journal</a></p><p><a href="author-guidelines.html">Author Guidelines</a></p><p><a href="submit-paper.html">Submit Paper</a></p></div>
-    <div><h3>Contact</h3><p>Email: director@avaayainfotech.com</p><p>Phone: +916203639756</p><p>Website: avaayainfotech.com</p></div>
-  </div>
+<article class="paper-item">
+
+<h5 class="paper-title">
+Detecting Linguistic Fraud in Supply Chains via Semantic Commitments
+</h5>
+
+<p class="paper-authors">
+Mitchelle Ashley Creado
+</p>
+
+<div class="paper-buttons">
+
+<a class="view-btn"
+   href="papers/volume-1/issue-1/AIPL-2026-004.pdf"
+   target="_blank"
+   rel="noopener noreferrer">
+   View PDF
+</a>
+
+<a class="download-btn"
+   href="papers/volume-1/issue-1/AIPL-2026-004.pdf"
+   download>
+   Download PDF
+</a>
+
+</div>
+</article>
+
+<!-- PAPER 5 -->
+
+<article class="paper-item">
+
+<h5 class="paper-title">
+A Dynamic Smart Scoring Framework for NAND Flash Wear Management: Statistical Validation, Lifespan Assessment, and Cost–Benefit Analysis
+</h5>
+
+<p class="paper-authors">
+Anjali Pandey, Ritesh Sadiwala, Ashish Mishra
+</p>
+
+<div class="paper-buttons">
+
+<a class="view-btn"
+   href="papers/volume-1/issue-1/AIPL-2026-005.pdf"
+   target="_blank"
+   rel="noopener noreferrer">
+   View PDF
+</a>
+
+<a class="download-btn"
+   href="papers/volume-1/issue-1/AIPL-2026-005.pdf"
+   download>
+   Download PDF
+</a>
+
+</div>
+</article>
+
+</div>
+
+<!-- UPCOMING ISSUE -->
+
+<div class="coming-soon">
+    <strong>Volume 1 Issue 2 (December 2026)</strong>
+    — Coming Soon
+</div>
+
+</div>
+
+<!-- SPECIAL ISSUES -->
+
+<div class="content-box">
+
+<h3>Special Issues / Proceedings</h3>
+
+<div class="issue-card">
+
+<h4 class="issue-heading">
+Conference Special Issue
+</h4>
+
+<article class="paper-item">
+
+<h5 class="paper-title">
+International e-Conference on Interdisciplinary Research, Education and Advanced Collaborative Technologies (INTREACT 2026)
+</h5>
+
+<p class="paper-authors">
+Conference Abstract Book
+</p>
+
+<div class="paper-buttons">
+
+<a class="view-btn"
+   href="papers/special-issues/INTREACT-2026.pdf"
+   target="_blank"
+   rel="noopener noreferrer">
+   View Abstract Book
+</a>
+
+<a class="download-btn"
+   href="papers/special-issues/INTREACT-2026.pdf"
+   download>
+   Download Abstract Book
+</a>
+
+</div>
+</article>
+
+</div>
+</div>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+<div class="footer-grid">
+
+<div>
+<h3>Avaaya Infotech Private Limited</h3>
+<p>Publishing, research support, academic collaboration and innovation services for institutions, researchers and students.</p>
+</div>
+
+<div>
+<h3>Quick Links</h3>
+<p><a href="about.html">About Journal</a></p>
+<p><a href="author-guidelines.html">Author Guidelines</a></p>
+<p><a href="submit-paper.html">Submit Paper</a></p>
+</div>
+
+<div>
+<h3>Contact</h3>
+<p>Email: director@avaayainfotech.com</p>
+<p>Phone: +916203639756</p>
+<p>Website: avaayainfotech.com</p>
+</div>
+
+</div>
 </footer>
-<div class="copyright">© 2026 Avaaya Infotech Private Limited. All Rights Reserved.</div>
 
-  </footer>
+<div class="copyright">
+© 2026 Avaaya Infotech Private Limited. All Rights Reserved.
+<br>
+AIPL Journal of Engineering Research &amp; Technology (AIPL-JERT).
+</div>
 
+<!-- PDF BUTTON ICONS -->
 
-  <!-- COPYRIGHT -->
-  <div class="copyright">
+<script>
+document.querySelectorAll(".view-btn").forEach(function(button) {
+    button.insertAdjacentHTML("afterbegin",
+        '<svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></svg>'
+    );
+});
 
-    © 2026 AIPL Journal of Engineering Research & Technology
-    (AIPL-JERT). All Rights Reserved.
-
-  </div>
-
+document.querySelectorAll(".download-btn").forEach(function(button) {
+    button.insertAdjacentHTML("afterbegin",
+        '<svg viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 16v4h16v-4"/></svg>'
+    );
+});
+</script>
 
 </body>
 </html>
